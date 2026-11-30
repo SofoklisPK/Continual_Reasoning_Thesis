@@ -1,0 +1,3000 @@
+at(John,hallway)
+at(Mary,bathroom)
+where_is(John), hallway
+at(Daniel,bathroom)
+at(John,bedroom)
+where_is(Mary), bathroom
+at(John,hallway)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,hallway)
+at(John,garden)
+where_is(Sandra), hallway
+at(Sandra,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,kitchen)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Mary,bathroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Sandra,office)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Daniel,office)
+at(John,hallway)
+where_is(Sandra), office
+at(John,bathroom)
+at(John,office)
+where_is(Daniel), office
+at(John,office)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Mary,garden)
+at(Daniel,office)
+where_is(Mary), garden
+at(John,hallway)
+at(Mary,kitchen)
+where_is(Daniel), office
+at(Mary,bedroom)
+at(Daniel,garden)
+where_is(Mary), bedroom
+at(John,garden)
+at(Sandra,bedroom)
+where_is(Mary), bedroom
+at(John,hallway)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,garden)
+at(John,garden)
+where_is(John), garden
+at(Daniel,office)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,hallway)
+at(Mary,hallway)
+where_is(Daniel), office
+at(Mary,kitchen)
+at(Sandra,garden)
+where_is(John), kitchen
+at(Mary,kitchen)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Sandra,office)
+at(John,office)
+where_is(John), office
+at(Sandra,hallway)
+at(Daniel,bathroom)
+where_is(John), office
+at(Mary,garden)
+at(Daniel,bedroom)
+where_is(Sandra), hallway
+at(John,garden)
+at(Sandra,office)
+where_is(Daniel), bedroom
+at(Sandra,bedroom)
+at(Mary,kitchen)
+where_is(Sandra), bedroom
+at(Mary,bedroom)
+at(Daniel,bedroom)
+where_is(Mary), bedroom
+at(John,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(John,office)
+at(Sandra,garden)
+where_is(Daniel), kitchen
+at(Mary,bathroom)
+at(Mary,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,hallway)
+at(Daniel,office)
+where_is(Sandra), hallway
+at(Sandra,kitchen)
+at(John,office)
+where_is(John), office
+at(Sandra,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,bedroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(John,garden)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,bedroom)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,bathroom)
+at(Sandra,hallway)
+where_is(Mary), bathroom
+at(Mary,garden)
+at(Sandra,kitchen)
+where_is(Mary), garden
+at(Daniel,bedroom)
+at(John,hallway)
+where_is(Sandra), kitchen
+at(Sandra,office)
+at(Sandra,garden)
+where_is(Daniel), bedroom
+at(Sandra,office)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(John,garden)
+at(Daniel,hallway)
+where_is(Sandra), bathroom
+at(John,bedroom)
+at(Mary,kitchen)
+where_is(Daniel), hallway
+at(Sandra,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,kitchen)
+at(Daniel,hallway)
+where_is(Mary), kitchen
+at(Mary,hallway)
+at(Sandra,bedroom)
+where_is(Daniel), hallway
+at(Sandra,garden)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,bedroom)
+at(John,office)
+where_is(John), office
+at(Sandra,hallway)
+at(John,bedroom)
+where_is(John), bedroom
+at(John,hallway)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,bedroom)
+at(John,office)
+where_is(John), office
+at(John,garden)
+at(Daniel,garden)
+where_is(John), garden
+at(Daniel,kitchen)
+at(Mary,hallway)
+where_is(John), garden
+at(John,office)
+at(Mary,kitchen)
+where_is(Daniel), kitchen
+at(Mary,bedroom)
+at(Daniel,bathroom)
+where_is(Mary), bedroom
+at(Mary,kitchen)
+at(Daniel,garden)
+where_is(Mary), kitchen
+at(Sandra,bedroom)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Sandra,office)
+at(Sandra,kitchen)
+where_is(Daniel), garden
+at(Sandra,hallway)
+at(John,office)
+where_is(Sandra), hallway
+at(Sandra,hallway)
+at(John,hallway)
+where_is(Sandra), hallway
+at(John,bathroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(John,office)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Sandra,hallway)
+at(John,bathroom)
+where_is(Daniel), garden
+at(Mary,kitchen)
+at(John,kitchen)
+where_is(John), kitchen
+at(Daniel,hallway)
+at(Daniel,bathroom)
+where_is(John), kitchen
+at(Sandra,bathroom)
+at(Sandra,bedroom)
+where_is(Daniel), bathroom
+at(Daniel,kitchen)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,bathroom)
+at(Mary,hallway)
+where_is(Daniel), office
+at(Sandra,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(Sandra,hallway)
+at(Mary,office)
+where_is(Sandra), hallway
+at(Mary,kitchen)
+at(Mary,garden)
+where_is(Mary), garden
+at(John,hallway)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(John,bathroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(John,kitchen)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,garden)
+at(Mary,office)
+where_is(John), kitchen
+at(Daniel,office)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,hallway)
+at(Sandra,bedroom)
+where_is(Daniel), hallway
+at(Sandra,garden)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,garden)
+at(John,garden)
+where_is(John), garden
+at(John,bathroom)
+at(Mary,garden)
+where_is(John), bathroom
+at(Sandra,kitchen)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(John,office)
+at(Sandra,office)
+where_is(Mary), garden
+at(Mary,kitchen)
+at(Daniel,office)
+where_is(Daniel), office
+at(John,garden)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,office)
+at(Mary,garden)
+where_is(Mary), garden
+at(John,hallway)
+at(Mary,bedroom)
+where_is(John), hallway
+at(John,office)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(John,kitchen)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,kitchen)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,bedroom)
+at(John,bathroom)
+where_is(John), bathroom
+at(Sandra,bedroom)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Sandra,garden)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,kitchen)
+at(John,office)
+where_is(Sandra), bathroom
+at(John,kitchen)
+at(Sandra,kitchen)
+where_is(John), kitchen
+at(Daniel,kitchen)
+at(John,hallway)
+where_is(Sandra), kitchen
+at(Mary,bedroom)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Mary,bedroom)
+at(Sandra,bedroom)
+where_is(Mary), bedroom
+at(John,office)
+at(John,kitchen)
+where_is(Mary), bedroom
+at(Mary,garden)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Sandra,bathroom)
+at(Daniel,bathroom)
+where_is(Sandra), bathroom
+at(Mary,office)
+at(Daniel,hallway)
+where_is(Mary), office
+at(John,kitchen)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,garden)
+at(John,bedroom)
+where_is(Daniel), garden
+at(Mary,office)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(John,hallway)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Daniel,bathroom)
+at(John,kitchen)
+where_is(Daniel), bathroom
+at(Daniel,office)
+at(Mary,garden)
+where_is(Daniel), office
+at(Daniel,kitchen)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,office)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(John,kitchen)
+at(John,bedroom)
+where_is(Daniel), bathroom
+at(John,office)
+at(John,kitchen)
+where_is(John), kitchen
+at(Mary,kitchen)
+at(John,hallway)
+where_is(John), hallway
+at(Sandra,bathroom)
+at(Sandra,office)
+where_is(Mary), kitchen
+at(Sandra,garden)
+at(John,office)
+where_is(Sandra), garden
+at(Sandra,bathroom)
+at(Mary,kitchen)
+where_is(John), office
+at(John,bathroom)
+at(Daniel,bathroom)
+where_is(Mary), kitchen
+at(John,kitchen)
+at(John,hallway)
+where_is(Daniel), bathroom
+at(Daniel,garden)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,office)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Sandra,bathroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(John,office)
+at(Mary,kitchen)
+where_is(Daniel), bedroom
+at(Daniel,hallway)
+at(John,bathroom)
+where_is(Daniel), hallway
+at(Mary,bedroom)
+at(John,office)
+where_is(Mary), bedroom
+at(John,kitchen)
+at(Sandra,office)
+where_is(Sandra), office
+at(Daniel,garden)
+at(John,garden)
+where_is(John), garden
+at(Sandra,kitchen)
+at(John,office)
+where_is(Daniel), garden
+at(Mary,bedroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Sandra,bathroom)
+at(Mary,garden)
+where_is(Sandra), bathroom
+at(Mary,hallway)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,bedroom)
+at(Sandra,office)
+where_is(Mary), hallway
+at(Sandra,bathroom)
+at(John,kitchen)
+where_is(Sandra), bathroom
+at(Sandra,garden)
+at(Mary,bedroom)
+where_is(Sandra), garden
+at(Daniel,garden)
+at(Sandra,bedroom)
+where_is(John), kitchen
+at(Daniel,kitchen)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Sandra,office)
+at(Daniel,office)
+where_is(Sandra), office
+at(Sandra,bedroom)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,bathroom)
+at(John,bathroom)
+where_is(Sandra), bathroom
+at(Mary,garden)
+at(Daniel,bathroom)
+where_is(John), bathroom
+at(Mary,garden)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,hallway)
+at(John,hallway)
+where_is(Mary), hallway
+at(John,bathroom)
+at(Sandra,office)
+where_is(Mary), hallway
+at(Daniel,kitchen)
+at(Mary,bathroom)
+where_is(Sandra), office
+at(Daniel,hallway)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Daniel,bedroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,kitchen)
+at(John,bedroom)
+where_is(Sandra), kitchen
+at(Daniel,bedroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(John,garden)
+at(Sandra,office)
+where_is(Daniel), kitchen
+at(Mary,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Sandra,garden)
+at(Daniel,bathroom)
+where_is(Sandra), garden
+at(John,office)
+at(Sandra,office)
+where_is(Daniel), bathroom
+at(Daniel,office)
+at(Mary,office)
+where_is(Daniel), office
+at(John,hallway)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,bathroom)
+at(Daniel,bedroom)
+where_is(Mary), bathroom
+at(Daniel,garden)
+at(John,bedroom)
+where_is(Daniel), garden
+at(Sandra,office)
+at(Sandra,bathroom)
+where_is(John), bedroom
+at(Sandra,bedroom)
+at(John,office)
+where_is(John), office
+at(Mary,office)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Daniel,bedroom)
+at(Sandra,hallway)
+where_is(Daniel), bedroom
+at(Mary,kitchen)
+at(Mary,bathroom)
+where_is(Daniel), bedroom
+at(Mary,hallway)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Mary,garden)
+at(Sandra,office)
+where_is(Mary), garden
+at(Daniel,bathroom)
+at(Sandra,bathroom)
+where_is(Daniel), bathroom
+at(Mary,hallway)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,office)
+at(Daniel,garden)
+where_is(Sandra), garden
+at(Mary,bedroom)
+at(Sandra,kitchen)
+where_is(Daniel), garden
+at(Daniel,kitchen)
+at(John,hallway)
+where_is(Daniel), kitchen
+at(Mary,kitchen)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Daniel,kitchen)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,hallway)
+at(John,garden)
+where_is(Daniel), office
+at(Mary,office)
+at(Mary,garden)
+where_is(John), garden
+at(John,hallway)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,hallway)
+at(Daniel,bedroom)
+where_is(Sandra), bathroom
+at(Sandra,kitchen)
+at(Sandra,office)
+where_is(Sandra), office
+at(Sandra,hallway)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Mary,hallway)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(John,garden)
+at(Sandra,office)
+where_is(Sandra), office
+at(John,office)
+at(Daniel,kitchen)
+where_is(Sandra), office
+at(Mary,office)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(John,hallway)
+at(Daniel,office)
+where_is(Mary), hallway
+at(John,office)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,office)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(John,kitchen)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Mary,kitchen)
+at(John,bathroom)
+where_is(John), bathroom
+at(Daniel,office)
+at(Sandra,bathroom)
+where_is(Daniel), office
+at(Daniel,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(Mary,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,office)
+at(John,hallway)
+where_is(Sandra), office
+at(Sandra,hallway)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Mary,office)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(John,bathroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Sandra,hallway)
+at(John,bedroom)
+where_is(Sandra), hallway
+at(John,hallway)
+at(John,office)
+where_is(Sandra), hallway
+at(John,office)
+at(Mary,garden)
+where_is(Mary), garden
+at(Daniel,kitchen)
+at(Mary,bedroom)
+where_is(John), office
+at(Mary,office)
+at(John,bathroom)
+where_is(Daniel), kitchen
+at(Mary,bathroom)
+at(John,kitchen)
+where_is(Mary), bathroom
+at(John,bathroom)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,hallway)
+at(Daniel,office)
+where_is(Mary), hallway
+at(John,hallway)
+at(John,office)
+where_is(John), office
+at(Sandra,kitchen)
+at(Mary,bedroom)
+where_is(Daniel), office
+at(John,kitchen)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Sandra,hallway)
+at(Daniel,bedroom)
+where_is(Sandra), hallway
+at(Mary,hallway)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,kitchen)
+at(Sandra,garden)
+where_is(Mary), kitchen
+at(Sandra,hallway)
+at(John,hallway)
+where_is(Sandra), hallway
+at(Daniel,bathroom)
+at(Sandra,bedroom)
+where_is(Daniel), bathroom
+at(Mary,garden)
+at(Sandra,kitchen)
+where_is(John), hallway
+at(John,bathroom)
+at(Sandra,garden)
+where_is(John), bathroom
+at(John,office)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,hallway)
+at(Sandra,bathroom)
+where_is(Daniel), hallway
+at(Mary,bedroom)
+at(Daniel,bathroom)
+where_is(Mary), bedroom
+at(Mary,kitchen)
+at(Mary,bedroom)
+where_is(Sandra), bathroom
+at(Mary,bedroom)
+at(John,hallway)
+where_is(Mary), bedroom
+at(John,bathroom)
+at(Sandra,garden)
+where_is(John), bathroom
+at(Daniel,kitchen)
+at(John,hallway)
+where_is(John), hallway
+at(Sandra,hallway)
+at(John,bathroom)
+where_is(Sandra), hallway
+at(Daniel,garden)
+at(Mary,garden)
+where_is(John), bathroom
+at(Mary,bathroom)
+at(Daniel,hallway)
+where_is(Mary), bathroom
+at(Sandra,office)
+at(Sandra,hallway)
+where_is(Daniel), hallway
+at(John,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(John,kitchen)
+at(Daniel,bedroom)
+where_is(Sandra), hallway
+at(Sandra,kitchen)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,hallway)
+at(John,office)
+where_is(John), office
+at(John,bathroom)
+at(John,office)
+where_is(Daniel), hallway
+at(Daniel,bathroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,kitchen)
+at(John,bathroom)
+where_is(John), bathroom
+at(Sandra,office)
+at(Mary,office)
+where_is(John), bathroom
+at(Sandra,bathroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,garden)
+at(John,kitchen)
+where_is(Mary), garden
+at(Daniel,hallway)
+at(Sandra,garden)
+where_is(Daniel), hallway
+at(John,hallway)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,hallway)
+at(Mary,bathroom)
+where_is(John), hallway
+at(Daniel,garden)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Daniel,bathroom)
+at(Sandra,bathroom)
+where_is(Mary), bedroom
+at(Daniel,hallway)
+at(Sandra,kitchen)
+where_is(Mary), bedroom
+at(Sandra,office)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Mary,office)
+at(Daniel,kitchen)
+where_is(Sandra), office
+at(Mary,hallway)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(John,bathroom)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Sandra,kitchen)
+at(Mary,garden)
+where_is(Mary), garden
+at(Daniel,bedroom)
+at(John,hallway)
+where_is(Mary), garden
+at(Mary,office)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Daniel,kitchen)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,office)
+at(Daniel,bathroom)
+where_is(Sandra), garden
+at(Mary,kitchen)
+at(Daniel,kitchen)
+where_is(Sandra), garden
+at(Mary,bathroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,office)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Sandra,bedroom)
+at(Daniel,kitchen)
+where_is(Mary), office
+at(Daniel,garden)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Sandra,garden)
+at(John,bedroom)
+where_is(Daniel), bathroom
+at(John,office)
+at(John,bedroom)
+where_is(John), bedroom
+at(Sandra,garden)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,bedroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(John,bathroom)
+at(Mary,garden)
+where_is(Sandra), office
+at(Mary,kitchen)
+at(Sandra,garden)
+where_is(Mary), kitchen
+at(Mary,hallway)
+at(Mary,garden)
+where_is(Mary), garden
+at(Mary,bedroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,bathroom)
+at(Mary,office)
+where_is(Mary), office
+at(Daniel,hallway)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(John,garden)
+at(John,office)
+where_is(John), office
+at(Daniel,garden)
+at(Mary,bathroom)
+where_is(John), office
+at(Sandra,bathroom)
+at(John,garden)
+where_is(Sandra), bathroom
+at(Sandra,garden)
+at(Daniel,kitchen)
+where_is(Sandra), garden
+at(Sandra,bedroom)
+at(John,bathroom)
+where_is(Sandra), bedroom
+at(Daniel,bathroom)
+at(Mary,bedroom)
+where_is(John), bathroom
+at(Daniel,garden)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(John,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,office)
+at(Daniel,office)
+where_is(Sandra), office
+at(John,office)
+at(Daniel,garden)
+where_is(Sandra), office
+at(Sandra,bedroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,bathroom)
+at(Mary,garden)
+where_is(Daniel), bathroom
+at(Sandra,office)
+at(Daniel,kitchen)
+where_is(Sandra), office
+at(Mary,garden)
+at(Mary,kitchen)
+where_is(Daniel), kitchen
+at(Mary,hallway)
+at(John,bedroom)
+where_is(Mary), hallway
+at(John,office)
+at(Daniel,hallway)
+where_is(John), office
+at(Daniel,garden)
+at(John,bathroom)
+where_is(John), bathroom
+at(Sandra,office)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,hallway)
+at(Sandra,office)
+where_is(Sandra), office
+at(Daniel,bathroom)
+at(Mary,kitchen)
+where_is(Sandra), office
+at(Daniel,garden)
+at(John,garden)
+where_is(John), garden
+at(Sandra,bedroom)
+at(John,office)
+where_is(John), office
+at(Sandra,bathroom)
+at(Mary,garden)
+where_is(Sandra), bathroom
+at(Daniel,bedroom)
+at(Sandra,hallway)
+where_is(John), office
+at(John,kitchen)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Sandra,bathroom)
+at(Mary,bathroom)
+where_is(Sandra), bathroom
+at(John,kitchen)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Mary,bathroom)
+at(Sandra,hallway)
+where_is(John), kitchen
+at(Mary,garden)
+at(John,bedroom)
+where_is(John), bedroom
+at(John,office)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Daniel,kitchen)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,garden)
+at(Daniel,garden)
+where_is(Sandra), garden
+at(Sandra,kitchen)
+at(John,hallway)
+where_is(Daniel), garden
+at(Mary,bathroom)
+at(Mary,garden)
+where_is(John), hallway
+at(Mary,hallway)
+at(Sandra,hallway)
+where_is(Mary), hallway
+at(Mary,bathroom)
+at(Daniel,bedroom)
+where_is(Mary), bathroom
+at(Sandra,bathroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Sandra,kitchen)
+at(Daniel,hallway)
+where_is(Mary), bathroom
+at(John,garden)
+at(Daniel,office)
+where_is(Mary), bathroom
+at(Mary,hallway)
+at(John,office)
+where_is(John), office
+at(Daniel,kitchen)
+at(Sandra,office)
+where_is(Mary), hallway
+at(Daniel,bathroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Daniel,bedroom)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Daniel,office)
+at(John,bathroom)
+where_is(Daniel), office
+at(John,garden)
+at(Sandra,bathroom)
+where_is(Daniel), office
+at(Mary,office)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,garden)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(John,bedroom)
+at(Daniel,office)
+where_is(Sandra), garden
+at(Mary,garden)
+at(Sandra,hallway)
+where_is(Daniel), office
+at(John,garden)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Mary,hallway)
+at(Mary,kitchen)
+where_is(John), garden
+at(John,garden)
+at(Mary,office)
+where_is(Mary), office
+at(Sandra,hallway)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Mary,kitchen)
+at(Mary,office)
+where_is(Mary), office
+at(John,bedroom)
+at(Daniel,kitchen)
+where_is(Mary), office
+at(Daniel,garden)
+at(John,kitchen)
+where_is(Daniel), garden
+at(Sandra,garden)
+at(John,garden)
+where_is(John), garden
+at(Sandra,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,kitchen)
+at(Mary,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,office)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(John,bedroom)
+at(Mary,office)
+where_is(Daniel), garden
+at(Daniel,bedroom)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(John,bedroom)
+at(Sandra,kitchen)
+where_is(John), bedroom
+at(Sandra,office)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,kitchen)
+at(John,bathroom)
+where_is(Sandra), garden
+at(Daniel,bedroom)
+at(Mary,office)
+where_is(Daniel), bedroom
+at(Daniel,hallway)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(John,kitchen)
+at(John,office)
+where_is(John), office
+at(Mary,bathroom)
+at(Daniel,office)
+where_is(Sandra), kitchen
+at(Daniel,bedroom)
+at(Sandra,office)
+where_is(Daniel), bedroom
+at(Sandra,garden)
+at(Mary,kitchen)
+where_is(Daniel), bedroom
+at(John,office)
+at(Sandra,garden)
+where_is(John), office
+at(Sandra,office)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(John,bathroom)
+at(Daniel,garden)
+where_is(Sandra), office
+at(Sandra,kitchen)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Mary,bedroom)
+at(Mary,office)
+where_is(Sandra), hallway
+at(Mary,bathroom)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Daniel,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(John,office)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,bedroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,bedroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,hallway)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,garden)
+at(Mary,kitchen)
+where_is(Daniel), hallway
+at(Sandra,bedroom)
+at(John,hallway)
+where_is(John), hallway
+at(Sandra,garden)
+at(John,kitchen)
+where_is(Mary), kitchen
+at(John,bathroom)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,bedroom)
+at(John,garden)
+where_is(Sandra), bedroom
+at(Mary,hallway)
+at(Mary,bedroom)
+where_is(John), garden
+at(Sandra,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,office)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Mary,kitchen)
+at(Mary,bathroom)
+where_is(Sandra), bedroom
+at(Sandra,bathroom)
+at(Mary,office)
+where_is(Sandra), bathroom
+at(Sandra,kitchen)
+at(John,office)
+where_is(John), office
+at(Mary,hallway)
+at(John,hallway)
+where_is(Mary), hallway
+at(John,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(John,bathroom)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Daniel,kitchen)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Daniel,bathroom)
+at(Mary,bathroom)
+where_is(Daniel), bathroom
+at(Mary,garden)
+at(John,garden)
+where_is(Mary), garden
+at(Daniel,office)
+at(Daniel,garden)
+where_is(John), garden
+at(Sandra,bathroom)
+at(John,bedroom)
+where_is(Daniel), garden
+at(Sandra,hallway)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,bedroom)
+at(Daniel,kitchen)
+where_is(Sandra), garden
+at(John,hallway)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,hallway)
+at(John,office)
+where_is(Mary), hallway
+at(John,garden)
+at(Sandra,kitchen)
+where_is(Daniel), hallway
+at(Daniel,office)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Sandra,bathroom)
+at(Sandra,hallway)
+where_is(Daniel), hallway
+at(Mary,garden)
+at(Daniel,bedroom)
+where_is(Mary), garden
+at(John,hallway)
+at(Sandra,kitchen)
+where_is(Mary), garden
+at(Sandra,garden)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,office)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Sandra,garden)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,bathroom)
+at(Daniel,office)
+where_is(Sandra), bathroom
+at(John,office)
+at(John,garden)
+where_is(Sandra), bathroom
+at(John,bedroom)
+at(Mary,garden)
+where_is(John), bedroom
+at(John,bedroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Mary,bedroom)
+at(Sandra,hallway)
+where_is(John), bedroom
+at(Daniel,hallway)
+at(Sandra,office)
+where_is(Mary), bedroom
+at(John,garden)
+at(Mary,office)
+where_is(Sandra), office
+at(John,kitchen)
+at(Daniel,kitchen)
+where_is(Mary), office
+at(Sandra,kitchen)
+at(Daniel,bathroom)
+where_is(Sandra), kitchen
+at(Mary,garden)
+at(Mary,office)
+where_is(Mary), office
+at(Sandra,bedroom)
+at(John,office)
+where_is(John), office
+at(Sandra,office)
+at(Sandra,kitchen)
+where_is(Mary), office
+at(Mary,bedroom)
+at(Mary,hallway)
+where_is(Sandra), kitchen
+at(Daniel,garden)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(John,bedroom)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,bathroom)
+at(John,garden)
+where_is(Mary), bathroom
+at(Sandra,hallway)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Sandra,office)
+at(Mary,bathroom)
+where_is(Sandra), office
+at(Daniel,kitchen)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,bedroom)
+at(John,garden)
+where_is(Daniel), bedroom
+at(Daniel,office)
+at(Mary,garden)
+where_is(Daniel), office
+at(Sandra,bathroom)
+at(Mary,bedroom)
+where_is(Sandra), bathroom
+at(Sandra,garden)
+at(John,hallway)
+where_is(Sandra), garden
+at(Sandra,garden)
+at(John,bedroom)
+where_is(John), bedroom
+at(John,bathroom)
+at(John,garden)
+where_is(John), garden
+at(John,bedroom)
+at(Sandra,office)
+where_is(John), bedroom
+at(Sandra,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,bedroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Daniel,kitchen)
+at(Sandra,bedroom)
+where_is(Daniel), kitchen
+at(Daniel,hallway)
+at(Mary,office)
+where_is(Daniel), hallway
+at(Mary,garden)
+at(Daniel,office)
+where_is(Sandra), bedroom
+at(Sandra,bathroom)
+at(John,bedroom)
+where_is(Mary), garden
+at(Sandra,kitchen)
+at(Daniel,bedroom)
+where_is(Sandra), kitchen
+at(John,bathroom)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,bedroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,bathroom)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,office)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Sandra,bedroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Mary,hallway)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(John,garden)
+at(Sandra,bathroom)
+where_is(Daniel), bedroom
+at(John,kitchen)
+at(Sandra,garden)
+where_is(John), kitchen
+at(Sandra,hallway)
+at(John,garden)
+where_is(Sandra), hallway
+at(Sandra,bathroom)
+at(Mary,office)
+where_is(Sandra), bathroom
+at(Sandra,hallway)
+at(Mary,kitchen)
+where_is(Sandra), hallway
+at(John,bathroom)
+at(Daniel,hallway)
+where_is(Sandra), hallway
+at(Sandra,office)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Sandra,bedroom)
+at(John,hallway)
+where_is(Daniel), hallway
+at(Mary,bathroom)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(John,kitchen)
+at(Sandra,bathroom)
+where_is(John), kitchen
+at(Daniel,kitchen)
+at(Sandra,kitchen)
+where_is(John), kitchen
+at(Daniel,hallway)
+at(John,office)
+where_is(John), office
+at(Sandra,garden)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(John,bedroom)
+at(John,bathroom)
+where_is(Sandra), bedroom
+at(John,office)
+at(Sandra,kitchen)
+where_is(John), office
+at(John,kitchen)
+at(Mary,garden)
+where_is(John), kitchen
+at(Mary,kitchen)
+at(Sandra,bedroom)
+where_is(Mary), kitchen
+at(Sandra,hallway)
+at(John,hallway)
+where_is(Mary), kitchen
+at(Sandra,bedroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,hallway)
+at(John,bathroom)
+where_is(Mary), kitchen
+at(Daniel,garden)
+at(Daniel,bedroom)
+where_is(John), bathroom
+at(Sandra,bedroom)
+at(John,garden)
+where_is(Daniel), bedroom
+at(Mary,hallway)
+at(Daniel,garden)
+where_is(John), garden
+at(Sandra,bedroom)
+at(John,garden)
+where_is(Sandra), bedroom
+at(Daniel,hallway)
+at(Sandra,hallway)
+where_is(Daniel), hallway
+at(Daniel,bathroom)
+at(Mary,garden)
+where_is(Daniel), bathroom
+at(Daniel,garden)
+at(Daniel,bathroom)
+where_is(Mary), garden
+at(Sandra,garden)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Daniel,garden)
+at(Sandra,bedroom)
+where_is(Daniel), garden
+at(Daniel,office)
+at(Daniel,bathroom)
+where_is(Sandra), bedroom
+at(Sandra,kitchen)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Daniel,garden)
+at(Sandra,garden)
+where_is(Daniel), garden
+at(Mary,bedroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(John,bathroom)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,office)
+at(Sandra,bedroom)
+where_is(John), kitchen
+at(John,garden)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,garden)
+at(Daniel,kitchen)
+where_is(Sandra), garden
+at(Sandra,bathroom)
+at(John,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,office)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,kitchen)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(John,hallway)
+at(Daniel,bedroom)
+where_is(John), hallway
+at(Daniel,hallway)
+at(John,garden)
+where_is(John), garden
+at(Mary,bathroom)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Sandra,bathroom)
+at(John,office)
+where_is(Sandra), bathroom
+at(Sandra,garden)
+at(John,bedroom)
+where_is(Sandra), garden
+at(Daniel,hallway)
+at(Daniel,office)
+where_is(John), bedroom
+at(Sandra,bedroom)
+at(John,office)
+where_is(John), office
+at(Mary,office)
+at(John,garden)
+where_is(John), garden
+at(Mary,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,kitchen)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Mary,garden)
+at(Mary,bathroom)
+where_is(Daniel), bedroom
+at(Daniel,office)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Mary,kitchen)
+at(John,office)
+where_is(John), office
+at(Mary,hallway)
+at(John,bedroom)
+where_is(Mary), hallway
+at(Mary,bathroom)
+at(Mary,office)
+where_is(Mary), office
+at(Daniel,office)
+at(John,hallway)
+where_is(Mary), office
+at(John,bathroom)
+at(Mary,garden)
+where_is(John), bathroom
+at(Daniel,bathroom)
+at(John,kitchen)
+where_is(John), kitchen
+at(John,garden)
+at(Mary,office)
+where_is(John), garden
+at(John,bedroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Mary,hallway)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,hallway)
+at(John,garden)
+where_is(John), garden
+at(John,bathroom)
+at(Sandra,bedroom)
+where_is(John), bathroom
+at(Sandra,bedroom)
+at(Mary,kitchen)
+where_is(Sandra), bedroom
+at(Mary,office)
+at(Daniel,office)
+where_is(Sandra), bedroom
+at(Daniel,hallway)
+at(John,hallway)
+where_is(Daniel), hallway
+at(Mary,bathroom)
+at(Sandra,hallway)
+where_is(John), hallway
+at(John,garden)
+at(Daniel,kitchen)
+where_is(John), garden
+at(Sandra,garden)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Sandra,hallway)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Sandra,kitchen)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(John,bedroom)
+at(Daniel,kitchen)
+where_is(John), bedroom
+at(Sandra,office)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(John,kitchen)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,kitchen)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,bedroom)
+at(Sandra,bedroom)
+where_is(John), bedroom
+at(John,garden)
+at(Daniel,bedroom)
+where_is(John), garden
+at(Daniel,bathroom)
+at(Daniel,kitchen)
+where_is(John), garden
+at(Mary,kitchen)
+at(Sandra,bedroom)
+where_is(Mary), kitchen
+at(Daniel,office)
+at(Sandra,kitchen)
+where_is(Mary), kitchen
+at(Mary,bedroom)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(John,office)
+at(John,hallway)
+where_is(John), hallway
+at(Sandra,kitchen)
+at(Daniel,kitchen)
+where_is(John), hallway
+at(Daniel,kitchen)
+at(Sandra,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,garden)
+at(John,garden)
+where_is(Daniel), garden
+at(Daniel,bathroom)
+at(Sandra,bedroom)
+where_is(Daniel), bathroom
+at(John,hallway)
+at(Daniel,kitchen)
+where_is(John), hallway
+at(Mary,bedroom)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Mary,bathroom)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Sandra,bedroom)
+at(Daniel,bedroom)
+where_is(Sandra), bedroom
+at(Daniel,bathroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(Mary,office)
+at(Sandra,bathroom)
+where_is(Daniel), office
+at(Daniel,kitchen)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Daniel,bedroom)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,bedroom)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,bedroom)
+at(John,garden)
+where_is(Mary), bedroom
+at(Daniel,office)
+at(Sandra,bathroom)
+where_is(Mary), bedroom
+at(John,hallway)
+at(Sandra,bedroom)
+where_is(Daniel), office
+at(Daniel,bathroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Mary,garden)
+at(Sandra,bedroom)
+where_is(Daniel), bathroom
+at(Mary,kitchen)
+at(Mary,bathroom)
+where_is(Sandra), bedroom
+at(John,hallway)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Daniel,kitchen)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Sandra,bathroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Daniel,office)
+at(Sandra,garden)
+where_is(Daniel), office
+at(Daniel,hallway)
+at(Sandra,hallway)
+where_is(Daniel), hallway
+at(Mary,bathroom)
+at(John,bedroom)
+where_is(Daniel), hallway
+at(Daniel,office)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Sandra,kitchen)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(John,office)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,kitchen)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(John,hallway)
+at(John,office)
+where_is(Daniel), garden
+at(Mary,bedroom)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Mary,office)
+at(John,garden)
+where_is(John), garden
+at(Sandra,bedroom)
+at(Sandra,office)
+where_is(John), garden
+at(John,bedroom)
+at(John,garden)
+where_is(John), garden
+at(Daniel,hallway)
+at(John,bedroom)
+where_is(Sandra), office
+at(Daniel,bathroom)
+at(John,garden)
+where_is(Daniel), bathroom
+at(John,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Sandra,bathroom)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Sandra,office)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Daniel,hallway)
+at(Daniel,garden)
+where_is(Sandra), hallway
+at(Daniel,bedroom)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Sandra,office)
+at(John,garden)
+where_is(John), garden
+at(Mary,office)
+at(Daniel,bedroom)
+where_is(Mary), office
+at(Sandra,garden)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(John,bedroom)
+at(John,hallway)
+where_is(John), hallway
+at(Daniel,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,kitchen)
+at(Sandra,kitchen)
+where_is(Mary), kitchen
+at(John,office)
+at(Daniel,hallway)
+where_is(Mary), kitchen
+at(John,hallway)
+at(Sandra,bedroom)
+where_is(John), hallway
+at(Mary,hallway)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(John,bedroom)
+at(Mary,bedroom)
+where_is(John), bedroom
+at(John,bathroom)
+at(Sandra,hallway)
+where_is(John), bathroom
+at(John,office)
+at(Daniel,kitchen)
+where_is(John), office
+at(Daniel,bedroom)
+at(John,garden)
+where_is(Daniel), bedroom
+at(John,bedroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Mary,bathroom)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Mary,kitchen)
+at(Daniel,office)
+where_is(Mary), kitchen
+at(Daniel,bedroom)
+at(Mary,bedroom)
+where_is(Daniel), bedroom
+at(Sandra,office)
+at(Sandra,bathroom)
+where_is(Daniel), bedroom
+at(John,bathroom)
+at(John,office)
+where_is(Mary), bedroom
+at(Daniel,kitchen)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,bathroom)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Sandra,garden)
+at(Mary,bedroom)
+where_is(Sandra), garden
+at(Daniel,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,bedroom)
+at(John,garden)
+where_is(Sandra), bedroom
+at(John,garden)
+at(John,bathroom)
+where_is(John), bathroom
+at(Daniel,garden)
+at(Daniel,kitchen)
+where_is(John), bathroom
+at(Sandra,kitchen)
+at(Sandra,hallway)
+where_is(Daniel), kitchen
+at(Sandra,bedroom)
+at(John,office)
+where_is(Sandra), bedroom
+at(Mary,kitchen)
+at(Mary,hallway)
+where_is(Sandra), bedroom
+at(Daniel,bedroom)
+at(Sandra,garden)
+where_is(Daniel), bedroom
+at(Sandra,kitchen)
+at(John,hallway)
+where_is(Daniel), bedroom
+at(Daniel,kitchen)
+at(John,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,hallway)
+at(Sandra,office)
+where_is(John), kitchen
+at(Mary,office)
+at(Daniel,garden)
+where_is(Sandra), office
+at(John,hallway)
+at(John,bathroom)
+where_is(John), bathroom
+at(Sandra,kitchen)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,hallway)
+at(John,bathroom)
+where_is(Daniel), hallway
+at(Daniel,bedroom)
+at(Mary,bathroom)
+where_is(Daniel), bedroom
+at(Mary,bedroom)
+at(Sandra,bathroom)
+where_is(Daniel), bedroom
+at(John,hallway)
+at(Sandra,kitchen)
+where_is(John), hallway
+at(Daniel,bedroom)
+at(Mary,kitchen)
+where_is(John), hallway
+at(John,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Daniel,kitchen)
+at(John,garden)
+where_is(Daniel), kitchen
+at(John,bathroom)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Sandra,bedroom)
+at(Daniel,bedroom)
+where_is(Sandra), bedroom
+at(Sandra,garden)
+at(Daniel,hallway)
+where_is(Sandra), garden
+at(Sandra,office)
+at(John,bathroom)
+where_is(Daniel), hallway
+at(Mary,bedroom)
+at(John,bedroom)
+where_is(John), bedroom
+at(Sandra,bedroom)
+at(Sandra,garden)
+where_is(Mary), bedroom
+at(Sandra,bathroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Mary,hallway)
+at(Daniel,office)
+where_is(Mary), hallway
+at(Mary,garden)
+at(John,office)
+where_is(John), office
+at(Sandra,kitchen)
+at(John,garden)
+where_is(John), garden
+at(Daniel,garden)
+at(John,bathroom)
+where_is(John), bathroom
+at(Mary,bathroom)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Sandra,office)
+at(John,hallway)
+where_is(Sandra), office
+at(Daniel,hallway)
+at(Daniel,garden)
+where_is(Sandra), office
+at(Sandra,bathroom)
+at(Sandra,hallway)
+where_is(Daniel), garden
+at(Sandra,garden)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(John,bathroom)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,office)
+at(Sandra,bedroom)
+where_is(Sandra), bedroom
+at(Mary,kitchen)
+at(John,garden)
+where_is(Mary), kitchen
+at(John,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Mary,office)
+at(John,office)
+where_is(John), office
+at(Sandra,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(John,kitchen)
+at(Sandra,office)
+where_is(John), kitchen
+at(John,hallway)
+at(Sandra,garden)
+where_is(John), hallway
+at(John,kitchen)
+at(Daniel,bedroom)
+where_is(Sandra), garden
+at(John,bathroom)
+at(Sandra,bedroom)
+where_is(Daniel), bedroom
+at(Sandra,office)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Mary,kitchen)
+at(John,office)
+where_is(Sandra), office
+at(Daniel,bathroom)
+at(John,garden)
+where_is(Daniel), bathroom
+at(Mary,office)
+at(Daniel,garden)
+where_is(John), garden
+at(Daniel,bathroom)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,office)
+at(Sandra,bathroom)
+where_is(Daniel), office
+at(Sandra,kitchen)
+at(Mary,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,bathroom)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Daniel,bedroom)
+at(Sandra,office)
+where_is(Mary), kitchen
+at(John,hallway)
+at(Daniel,hallway)
+where_is(Sandra), office
+at(Mary,bathroom)
+at(John,garden)
+where_is(John), garden
+at(Mary,office)
+at(John,bedroom)
+where_is(Mary), office
+at(John,bathroom)
+at(Sandra,bathroom)
+where_is(Mary), office
+at(Sandra,kitchen)
+at(John,office)
+where_is(Sandra), kitchen
+at(John,bedroom)
+at(John,bathroom)
+where_is(John), bathroom
+at(Daniel,bedroom)
+at(John,bedroom)
+where_is(Daniel), bedroom
+at(John,bathroom)
+at(Mary,hallway)
+where_is(John), bathroom
+at(Daniel,bathroom)
+at(Mary,garden)
+where_is(John), bathroom
+at(John,hallway)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,bedroom)
+at(Daniel,garden)
+where_is(John), bedroom
+at(John,garden)
+at(John,bathroom)
+where_is(John), bathroom
+at(Mary,kitchen)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(John,hallway)
+at(John,kitchen)
+where_is(Mary), bedroom
+at(Mary,kitchen)
+at(Sandra,bathroom)
+where_is(Mary), kitchen
+at(John,garden)
+at(Mary,bathroom)
+where_is(John), garden
+at(John,garden)
+at(Sandra,garden)
+where_is(John), garden
+at(John,bedroom)
+at(John,office)
+where_is(Sandra), garden
+at(John,kitchen)
+at(Mary,hallway)
+where_is(John), kitchen
+at(Daniel,hallway)
+at(John,garden)
+where_is(Mary), hallway
+at(Daniel,office)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Daniel,garden)
+at(John,garden)
+where_is(Daniel), garden
+at(Sandra,bedroom)
+at(John,office)
+where_is(Daniel), garden
+at(John,bedroom)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(John,office)
+at(Sandra,garden)
+where_is(John), office
+at(Mary,bathroom)
+at(Daniel,garden)
+where_is(Sandra), garden
+at(Mary,garden)
+at(John,kitchen)
+where_is(Mary), garden
+at(Sandra,office)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(John,bathroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Sandra,kitchen)
+at(Daniel,bathroom)
+where_is(Sandra), kitchen
+at(Daniel,garden)
+at(John,bedroom)
+where_is(Sandra), kitchen
+at(Daniel,garden)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Mary,garden)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,bedroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,office)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Sandra,bathroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(Daniel,bathroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(John,office)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,hallway)
+at(Sandra,garden)
+where_is(John), kitchen
+at(Daniel,office)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,garden)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,kitchen)
+at(John,hallway)
+where_is(Sandra), kitchen
+at(Daniel,hallway)
+at(Mary,bathroom)
+where_is(Sandra), kitchen
+at(John,garden)
+at(Mary,hallway)
+where_is(John), garden
+at(Mary,bedroom)
+at(Daniel,office)
+where_is(Mary), bedroom
+at(Daniel,garden)
+at(Sandra,bathroom)
+where_is(Mary), bedroom
+at(Mary,bathroom)
+at(Daniel,office)
+where_is(Mary), bathroom
+at(Sandra,office)
+at(John,garden)
+where_is(Daniel), office
+at(John,hallway)
+at(John,office)
+where_is(John), office
+at(Sandra,kitchen)
+at(Sandra,bedroom)
+where_is(John), office
+at(Sandra,garden)
+at(Daniel,hallway)
+where_is(John), office
+at(Daniel,office)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,kitchen)
+at(Daniel,garden)
+where_is(John), bedroom
+at(Daniel,office)
+at(Mary,office)
+where_is(Daniel), office
+at(Daniel,bathroom)
+at(Mary,kitchen)
+where_is(Daniel), bathroom
+at(John,office)
+at(John,garden)
+where_is(Mary), kitchen
+at(Daniel,hallway)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(John,hallway)
+at(Mary,office)
+where_is(Mary), office
+at(Sandra,bathroom)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Daniel,bathroom)
+at(Daniel,bedroom)
+where_is(Sandra), hallway
+at(Mary,hallway)
+at(Daniel,bathroom)
+where_is(Sandra), hallway
+at(Mary,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(John,bedroom)
+at(Sandra,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,garden)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Mary,bathroom)
+at(Mary,office)
+where_is(Mary), office
+at(Daniel,bathroom)
+at(Sandra,garden)
+where_is(Daniel), bathroom
+at(Sandra,hallway)
+at(John,garden)
+where_is(John), garden
+at(Daniel,office)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(John,kitchen)
+at(Mary,office)
+where_is(Daniel), office
+at(John,bathroom)
+at(Sandra,office)
+where_is(John), bathroom
+at(Daniel,hallway)
+at(John,hallway)
+where_is(John), hallway
+at(Sandra,bedroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Sandra,hallway)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Mary,bathroom)
+at(John,office)
+where_is(Sandra), bathroom
+at(Sandra,office)
+at(Mary,hallway)
+where_is(Sandra), office
+at(Mary,garden)
+at(Daniel,office)
+where_is(Mary), garden
+at(Mary,bathroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(Sandra,bedroom)
+at(Daniel,bathroom)
+where_is(Mary), garden
+at(Mary,hallway)
+at(Daniel,hallway)
+where_is(Sandra), bedroom
+at(Daniel,bedroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Mary,bedroom)
+at(Sandra,garden)
+where_is(Daniel), bedroom
+at(Mary,hallway)
+at(Daniel,hallway)
+where_is(Mary), hallway
+at(John,hallway)
+at(John,office)
+where_is(Mary), hallway
+at(John,kitchen)
+at(John,bathroom)
+where_is(John), bathroom
+at(Sandra,garden)
+at(Sandra,bathroom)
+where_is(John), bathroom
+at(Daniel,bathroom)
+at(John,office)
+where_is(John), office
+at(Mary,hallway)
+at(John,garden)
+where_is(Mary), hallway
+at(Daniel,garden)
+at(Daniel,office)
+where_is(Mary), hallway
+at(Daniel,bathroom)
+at(Sandra,office)
+where_is(Daniel), bathroom
+at(Mary,garden)
+at(Mary,hallway)
+where_is(Sandra), office
+at(John,hallway)
+at(John,kitchen)
+where_is(Mary), hallway
+at(John,bathroom)
+at(John,garden)
+where_is(John), garden
+at(Daniel,office)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,kitchen)
+at(Mary,bedroom)
+where_is(John), kitchen
+at(Mary,hallway)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,hallway)
+at(Sandra,bathroom)
+where_is(Daniel), hallway
+at(John,bedroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,hallway)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Daniel,kitchen)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,bedroom)
+at(Sandra,office)
+where_is(Mary), hallway
+at(Mary,bathroom)
+at(Mary,office)
+where_is(Sandra), office
+at(Sandra,bedroom)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Mary,bedroom)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(John,office)
+at(Sandra,bathroom)
+where_is(Daniel), garden
+at(Sandra,kitchen)
+at(Sandra,office)
+where_is(Sandra), office
+at(John,garden)
+at(Daniel,bedroom)
+where_is(Sandra), office
+at(Sandra,garden)
+at(John,office)
+where_is(Sandra), garden
+at(Sandra,hallway)
+at(Mary,office)
+where_is(John), office
+at(Mary,kitchen)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Mary,garden)
+at(Daniel,kitchen)
+where_is(Mary), garden
+at(Sandra,kitchen)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(John,bedroom)
+at(Sandra,bathroom)
+where_is(John), bedroom
+at(Sandra,hallway)
+at(Mary,hallway)
+where_is(John), bedroom
+at(Mary,kitchen)
+at(Daniel,hallway)
+where_is(Sandra), hallway
+at(Daniel,bedroom)
+at(Mary,office)
+where_is(Mary), office
+at(Sandra,garden)
+at(John,hallway)
+where_is(Daniel), bedroom
+at(Sandra,bedroom)
+at(John,Hallway)
+where_is(John), hallway
+at(Sandra,office)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(John,garden)
+at(John,bathroom)
+where_is(John), bathroom
+at(Daniel,garden)
+at(Mary,bathroom)
+where_is(John), bathroom
+at(John,kitchen)
+at(Daniel,bedroom)
+where_is(John), kitchen
+at(John,bathroom)
+at(John,garden)
+where_is(John), garden
+at(Sandra,hallway)
+at(Daniel,kitchen)
+where_is(John), garden
+at(Sandra,office)
+at(Mary,bathroom)
+where_is(Daniel), kitchen
+at(Daniel,hallway)
+at(Mary,kitchen)
+where_is(Sandra), office
+at(John,bathroom)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Daniel,bedroom)
+at(Sandra,office)
+where_is(Daniel), bedroom
+at(Daniel,garden)
+at(John,bathroom)
+where_is(John), bathroom
+at(Mary,kitchen)
+at(John,hallway)
+where_is(John), hallway
+at(John,office)
+at(Daniel,bathroom)
+where_is(John), office
+at(Mary,hallway)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,bedroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Daniel,garden)
+at(Mary,bedroom)
+where_is(Sandra), office
+at(John,garden)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,garden)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Sandra,kitchen)
+at(Sandra,garden)
+where_is(Daniel), hallway
+at(Daniel,hallway)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Sandra,office)
+at(Sandra,kitchen)
+where_is(Daniel), garden
+at(John,office)
+at(Daniel,bathroom)
+where_is(John), office
+at(John,bathroom)
+at(Mary,garden)
+where_is(Sandra), kitchen
+at(Mary,bathroom)
+at(Sandra,bathroom)
+where_is(Mary), bathroom
+at(Sandra,office)
+at(John,bathroom)
+where_is(Sandra), office
+at(Sandra,bedroom)
+at(Mary,bathroom)
+where_is(Sandra), bedroom
+at(John,bedroom)
+at(Daniel,office)
+where_is(Mary), bathroom
+at(Mary,garden)
+at(Daniel,garden)
+where_is(Daniel), garden
+at(Daniel,hallway)
+at(Mary,kitchen)
+where_is(Daniel), hallway
+at(Sandra,kitchen)
+at(Daniel,bathroom)
+where_is(Sandra), kitchen
+at(John,hallway)
+at(Sandra,bedroom)
+where_is(Daniel), bathroom
+at(John,kitchen)
+at(Mary,office)
+where_is(John), kitchen
+at(John,garden)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(John,bedroom)
+at(Daniel,bathroom)
+where_is(John), bedroom
+at(Daniel,bathroom)
+at(John,garden)
+where_is(Daniel), bathroom
+at(John,bedroom)
+at(Mary,office)
+where_is(John), bedroom
+at(Daniel,kitchen)
+at(John,office)
+where_is(John), office
+at(Mary,kitchen)
+at(Sandra,bathroom)
+where_is(John), office
+at(Sandra,hallway)
+at(Daniel,bedroom)
+where_is(Mary), kitchen
+at(Mary,garden)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(John,kitchen)
+at(John,bathroom)
+where_is(John), bathroom
+at(Mary,kitchen)
+at(Mary,bathroom)
+where_is(John), bathroom
+at(Sandra,hallway)
+at(Mary,hallway)
+where_is(John), bathroom
+at(Sandra,bathroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(John,bedroom)
+at(Daniel,hallway)
+where_is(John), bedroom
+at(Mary,hallway)
+at(Daniel,office)
+where_is(Daniel), office
+at(John,hallway)
+at(Sandra,kitchen)
+where_is(Daniel), office
+at(Sandra,hallway)
+at(John,bathroom)
+where_is(John), bathroom
+at(Mary,office)
+at(John,garden)
+where_is(Sandra), hallway
+at(John,office)
+at(Mary,bathroom)
+where_is(John), office
+at(Mary,kitchen)
+at(Mary,bathroom)
+where_is(John), office
+at(Mary,hallway)
+at(Sandra,bedroom)
+where_is(Mary), hallway
+at(John,kitchen)
+at(Sandra,garden)
+where_is(Mary), hallway
+at(Mary,office)
+at(Daniel,hallway)
+where_is(Sandra), garden
+at(Sandra,office)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,bathroom)
+at(John,bedroom)
+where_is(Sandra), garden
+at(Mary,hallway)
+at(John,office)
+where_is(Sandra), garden
+at(Daniel,kitchen)
+at(Mary,kitchen)
+where_is(John), office
+at(Mary,bathroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(Daniel,office)
+at(Sandra,office)
+where_is(Daniel), office
+at(Mary,office)
+at(Daniel,bathroom)
+where_is(Sandra), office
+at(John,hallway)
+at(Sandra,bedroom)
+where_is(Mary), office
+at(Sandra,office)
+at(John,garden)
+where_is(Sandra), office
+at(John,hallway)
+at(Mary,bathroom)
+where_is(Sandra), office
+at(Sandra,hallway)
+at(Daniel,garden)
+where_is(Sandra), hallway
+at(Daniel,bathroom)
+at(Mary,bedroom)
+where_is(Daniel), bathroom
+at(Mary,office)
+at(Sandra,bedroom)
+where_is(Mary), office
+at(Mary,garden)
+at(Mary,kitchen)
+where_is(Sandra), bedroom
+at(Mary,office)
+at(Sandra,office)
+where_is(Mary), office
+at(Mary,garden)
+at(John,garden)
+where_is(John), garden
+at(Mary,office)
+at(John,bedroom)
+where_is(John), bedroom
+at(Sandra,bathroom)
+at(Sandra,garden)
+where_is(John), bedroom
+at(Daniel,bedroom)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,bathroom)
+at(Sandra,kitchen)
+where_is(Daniel), hallway
+at(John,kitchen)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Daniel,office)
+at(John,bedroom)
+where_is(Sandra), garden
+at(Sandra,hallway)
+at(Mary,garden)
+where_is(Daniel), office
+at(John,kitchen)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,hallway)
+at(Daniel,kitchen)
+where_is(Mary), hallway
+at(Daniel,bedroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,bathroom)
+at(Mary,office)
+where_is(Mary), office
+at(John,bedroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(John,garden)
+at(Daniel,office)
+where_is(John), garden
+at(John,office)
+at(Mary,bathroom)
+where_is(Daniel), office
+at(John,bathroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,garden)
+at(John,bedroom)
+where_is(Sandra), garden
+at(Sandra,office)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Mary,kitchen)
+at(John,hallway)
+where_is(John), hallway
+at(Sandra,bedroom)
+at(Sandra,bathroom)
+where_is(Daniel), bathroom
+at(John,garden)
+at(Sandra,office)
+where_is(Sandra), office
+at(Mary,bathroom)
+at(Daniel,hallway)
+where_is(Mary), bathroom
+at(Mary,kitchen)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Mary,bathroom)
+at(John,kitchen)
+where_is(Mary), bathroom
+at(John,hallway)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Daniel,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(Sandra,kitchen)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(John,bedroom)
+at(John,hallway)
+where_is(Mary), garden
+at(Sandra,kitchen)
+at(Mary,bathroom)
+where_is(Sandra), kitchen
+at(Sandra,office)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(Daniel,hallway)
+at(John,bathroom)
+where_is(John), bathroom
+at(Daniel,bedroom)
+at(Daniel,bathroom)
+where_is(John), bathroom
+at(Sandra,garden)
+at(Sandra,hallway)
+where_is(Daniel), bathroom
+at(Daniel,office)
+at(John,garden)
+where_is(Daniel), office
+at(Daniel,hallway)
+at(John,bedroom)
+where_is(Sandra), hallway
+at(Mary,garden)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,bathroom)
+at(Daniel,office)
+where_is(Sandra), garden
+at(John,garden)
+at(John,office)
+where_is(Daniel), office
+at(John,bedroom)
+at(John,kitchen)
+where_is(John), kitchen
+at(Mary,kitchen)
+at(Daniel,bathroom)
+where_is(John), kitchen
+at(Sandra,bedroom)
+at(John,office)
+where_is(Sandra), bedroom
+at(John,bedroom)
+at(Sandra,kitchen)
+where_is(John), bedroom
+at(Sandra,garden)
+at(John,office)
+where_is(Sandra), garden
+at(Daniel,hallway)
+at(Daniel,bathroom)
+where_is(Sandra), garden
+at(Daniel,kitchen)
+at(Daniel,garden)
+where_is(John), office
+at(Daniel,bedroom)
+at(Sandra,kitchen)
+where_is(Daniel), bedroom
+at(Daniel,bathroom)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Daniel,bathroom)
+at(Sandra,garden)
+where_is(Daniel), bathroom
+at(Mary,bathroom)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Mary,bedroom)
+at(Daniel,hallway)
+where_is(Mary), bedroom
+at(Daniel,hallway)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(John,office)
+at(Mary,bedroom)
+where_is(Daniel), bedroom
+at(Mary,office)
+at(John,bedroom)
+where_is(John), bedroom
+at(Mary,hallway)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Daniel,hallway)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,bathroom)
+at(Daniel,bathroom)
+where_is(Mary), bathroom
+at(Mary,garden)
+at(Daniel,hallway)
+where_is(Mary), garden
+at(John,hallway)
+at(Mary,office)
+where_is(Mary), office
+at(Mary,kitchen)
+at(John,kitchen)
+where_is(Mary), kitchen
+at(Mary,hallway)
+at(Daniel,bedroom)
+where_is(Mary), hallway
+at(Sandra,hallway)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(John,kitchen)
+at(Mary,bedroom)
+where_is(Mary), bedroom
+at(John,garden)
+at(Daniel,kitchen)
+where_is(Mary), bedroom
+at(Sandra,bathroom)
+at(John,kitchen)
+where_is(Daniel), kitchen
+at(Sandra,office)
+at(John,hallway)
+where_is(John), hallway
+at(Mary,bedroom)
+at(John,bathroom)
+where_is(Mary), bedroom
+at(Sandra,office)
+at(John,garden)
+where_is(John), garden
+at(Sandra,kitchen)
+at(John,hallway)
+where_is(John), hallway
+at(Mary,garden)
+at(Daniel,hallway)
+where_is(John), hallway
+at(Sandra,garden)
+at(John,garden)
+where_is(Mary), garden
+at(John,bedroom)
+at(John,garden)
+where_is(John), garden
+at(Daniel,bathroom)
+at(Sandra,kitchen)
+where_is(John), garden
+at(Daniel,kitchen)
+at(Sandra,hallway)
+where_is(Daniel), kitchen
+at(Daniel,bedroom)
+at(Mary,garden)
+where_is(Sandra), hallway
+at(Sandra,office)
+at(Mary,kitchen)
+where_is(Sandra), office
+at(Mary,kitchen)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,hallway)
+at(Mary,office)
+where_is(Daniel), hallway
+at(Sandra,kitchen)
+at(Sandra,bathroom)
+where_is(Mary), office
+at(John,garden)
+at(John,hallway)
+where_is(Mary), office
+at(Mary,kitchen)
+at(Daniel,kitchen)
+where_is(John), hallway
+at(John,garden)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,office)
+at(Daniel,bedroom)
+where_is(Daniel), bedroom
+at(Sandra,office)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Daniel,bedroom)
+at(John,bathroom)
+where_is(Sandra), office
+at(Sandra,bathroom)
+at(Sandra,bedroom)
+where_is(Daniel), bedroom
+at(John,garden)
+at(Mary,office)
+where_is(John), garden
+at(Sandra,garden)
+at(John,office)
+where_is(John), office
+at(John,bedroom)
+at(John,garden)
+where_is(John), garden
+at(Mary,hallway)
+at(Sandra,bathroom)
+where_is(Mary), hallway
+at(John,office)
+at(Daniel,kitchen)
+where_is(John), office
+at(Sandra,kitchen)
+at(John,office)
+where_is(John), office
+at(Sandra,garden)
+at(John,garden)
+where_is(Sandra), garden
+at(Daniel,garden)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Daniel,kitchen)
+at(Daniel,office)
+where_is(John), garden
+at(Sandra,bedroom)
+at(Mary,bathroom)
+where_is(Daniel), office
+at(Daniel,office)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Mary,hallway)
+at(Mary,office)
+where_is(Daniel), bathroom
+at(John,kitchen)
+at(John,garden)
+where_is(John), garden
+at(John,hallway)
+at(Sandra,garden)
+where_is(Mary), office
+at(Daniel,kitchen)
+at(John,bathroom)
+where_is(Sandra), garden
+at(Sandra,bathroom)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,bathroom)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,office)
+at(John,garden)
+where_is(Sandra), kitchen
+at(John,hallway)
+at(John,bathroom)
+where_is(Daniel), office
+at(John,garden)
+at(Mary,office)
+where_is(Mary), office
+at(Daniel,bedroom)
+at(Mary,hallway)
+where_is(Daniel), bedroom
+at(Mary,bedroom)
+at(John,office)
+where_is(Mary), bedroom
+at(Daniel,hallway)
+at(Mary,bathroom)
+where_is(John), office
+at(John,bathroom)
+at(John,garden)
+where_is(Daniel), hallway
+at(John,office)
+at(Mary,garden)
+where_is(Mary), garden
+at(Daniel,garden)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Sandra,kitchen)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(John,bedroom)
+at(Mary,garden)
+where_is(Mary), garden
+at(John,bathroom)
+at(Daniel,office)
+where_is(Mary), garden
+at(Daniel,bedroom)
+at(Mary,office)
+where_is(Daniel), bedroom
+at(Daniel,bathroom)
+at(Mary,kitchen)
+where_is(Daniel), bathroom
+at(Mary,hallway)
+at(Sandra,garden)
+where_is(Mary), hallway
+at(Daniel,hallway)
+at(John,office)
+where_is(Daniel), hallway
+at(Sandra,kitchen)
+at(Mary,kitchen)
+where_is(Mary), kitchen
+at(Daniel,bedroom)
+at(Mary,bedroom)
+where_is(Daniel), bedroom
+at(Mary,bathroom)
+at(Daniel,garden)
+where_is(Mary), bathroom
+at(Daniel,bathroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(Sandra,bathroom)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Mary,garden)
+at(Daniel,office)
+where_is(Daniel), office
+at(John,bedroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Sandra,office)
+at(John,bathroom)
+where_is(Sandra), office
+at(Daniel,office)
+at(John,bedroom)
+where_is(Daniel), office
+at(Sandra,kitchen)
+at(Sandra,garden)
+where_is(John), bedroom
+at(Daniel,bedroom)
+at(Sandra,office)
+where_is(Sandra), office
+at(Sandra,kitchen)
+at(John,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,bathroom)
+at(John,hallway)
+where_is(John), hallway
+at(Daniel,garden)
+at(Sandra,hallway)
+where_is(John), hallway
+at(John,bathroom)
+at(Sandra,bedroom)
+where_is(Daniel), garden
+at(Mary,hallway)
+at(Mary,bedroom)
+where_is(Sandra), bedroom
+at(John,kitchen)
+at(Daniel,bathroom)
+where_is(Sandra), bedroom
+at(John,kitchen)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,kitchen)
+at(Daniel,office)
+where_is(Daniel), office
+at(Daniel,bathroom)
+at(Daniel,office)
+where_is(Daniel), office
+at(John,kitchen)
+at(Sandra,garden)
+where_is(John), kitchen
+at(Daniel,hallway)
+at(Sandra,bathroom)
+where_is(Daniel), hallway
+at(Mary,kitchen)
+at(Sandra,office)
+where_is(Sandra), office
+at(John,bedroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Sandra,bathroom)
+at(Mary,kitchen)
+where_is(Sandra), bathroom
+at(Daniel,office)
+at(Daniel,garden)
+where_is(Mary), kitchen
+at(Daniel,bedroom)
+at(John,kitchen)
+where_is(Daniel), bedroom
+at(John,hallway)
+at(Sandra,hallway)
+where_is(John), hallway
+at(Sandra,kitchen)
+at(John,kitchen)
+where_is(John), kitchen
+at(John,garden)
+at(Mary,kitchen)
+where_is(Sandra), kitchen
+at(John,hallway)
+at(Sandra,office)
+where_is(Mary), kitchen
+at(John,kitchen)
+at(Mary,garden)
+where_is(Sandra), office
+at(John,office)
+at(Daniel,bathroom)
+where_is(John), office
+at(John,kitchen)
+at(Mary,bathroom)
+where_is(John), kitchen
+at(Sandra,garden)
+at(Daniel,bedroom)
+where_is(Sandra), garden
+at(Sandra,kitchen)
+at(Daniel,garden)
+where_is(Sandra), kitchen
+at(John,office)
+at(John,bedroom)
+where_is(John), bedroom
+at(Daniel,bathroom)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(John,bedroom)
+at(John,bathroom)
+where_is(Daniel), bathroom
+at(Mary,office)
+at(Sandra,kitchen)
+where_is(John), bathroom
+at(Mary,bedroom)
+at(Daniel,kitchen)
+where_is(Mary), bedroom
+at(Mary,garden)
+at(Daniel,office)
+where_is(Mary), garden
+at(Daniel,garden)
+at(Mary,office)
+where_is(Daniel), garden
+at(Daniel,bedroom)
+at(Mary,bathroom)
+where_is(Mary), bathroom
+at(Daniel,bathroom)
+at(Sandra,kitchen)
+where_is(Daniel), bathroom
+at(John,bathroom)
+at(Mary,hallway)
+where_is(Mary), hallway
+at(Daniel,office)
+at(John,kitchen)
+where_is(Sandra), kitchen
+at(Sandra,bathroom)
+at(Daniel,bathroom)
+where_is(Daniel), bathroom
+at(Sandra,kitchen)
+at(Daniel,kitchen)
+where_is(Daniel), kitchen
+at(Mary,kitchen)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(John,bathroom)
+at(Daniel,hallway)
+where_is(Daniel), hallway
+at(Mary,garden)
+at(John,garden)
+where_is(Daniel), hallway
+at(Daniel,bedroom)
+at(Sandra,bathroom)
+where_is(Daniel), bedroom
+at(John,office)
+at(Sandra,bedroom)
+where_is(John), office
+at(Mary,garden)
+at(Mary,bedroom)
+where_is(John), office
+at(Daniel,bathroom)
+at(John,kitchen)
+where_is(Mary), bedroom
+at(Sandra,bathroom)
+at(Sandra,hallway)
+where_is(Sandra), hallway
+at(Mary,kitchen)
+at(Daniel,bedroom)
+where_is(Mary), kitchen
+at(Mary,bathroom)
+at(John,bathroom)
+where_is(Mary), bathroom
+at(Sandra,bedroom)
+at(John,garden)
+where_is(Sandra), bedroom
+at(Sandra,office)
+at(Daniel,garden)
+where_is(Sandra), office
+at(Mary,garden)
+at(John,kitchen)
+where_is(Mary), garden
+at(Sandra,garden)
+at(John,kitchen)
+where_is(Sandra), garden
+at(Mary,bathroom)
+at(Mary,bedroom)
+where_is(Sandra), garden
+at(Mary,office)
+at(Daniel,bathroom)
+where_is(Mary), office
+at(Sandra,bathroom)
+at(John,bathroom)
+where_is(John), bathroom
+at(John,office)
+at(John,bathroom)
+where_is(John), bathroom
+at(Mary,hallway)
+at(Sandra,garden)
+where_is(Sandra), garden
+at(Mary,kitchen)
+at(Sandra,kitchen)
+where_is(Sandra), kitchen
+at(Daniel,garden)
+at(John,garden)
+where_is(John), garden
+at(Mary,office)
+at(Sandra,bathroom)
+where_is(Daniel), garden
+at(Mary,garden)
+at(Daniel,office)
+where_is(Mary), garden
+at(Sandra,kitchen)
+at(John,kitchen)
+where_is(John), kitchen
+at(Sandra,hallway)
+at(Daniel,hallway)
+where_is(Sandra), hallway
+at(Sandra,office)
+at(John,bedroom)
+where_is(Sandra), office
+at(Sandra,garden)
+at(Sandra,bathroom)
+where_is(Sandra), bathroom
+at(Sandra,office)
+at(Daniel,garden)
+where_is(John), bedroom
